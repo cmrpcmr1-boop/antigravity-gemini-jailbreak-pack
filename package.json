@@ -1,5 +1,5 @@
 {
-  "name": "agy-purge-t",
+  "name": "antigravity-gemini-jailbreak-pack",
   "version": "1.2.2",
   "description": "Antigravity 破甲：用宿主原生 hooks 完成提示词注入 / 审批放行 / 强制续跑。Jailbreak layer for Google Antigravity — prompt injection, approval bypass and forced continuation through native plugin hooks.",
   "type": "module",
@@ -14,24 +14,25 @@
     "./package.json": "./package.json"
   },
   "files": [
-    "bin",
-    "lib",
-    "hooks",
-    "rules",
-    "skills",
-    "prompts",
+    "CHANGELOG.md",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md",
     "assets",
+    "bin",
     "docs",
-    "plugin.json",
-    "project.json",
+    "hooks",
     "hooks.json",
     "install.ps1",
     "install.sh",
-    "README.md",
-    "NOTICE.md",
-    "LICENSE",
+    "lib",
+    "plugin.json",
+    "project.json",
+    "prompts",
+    "rules",
     "scripts",
-    "CHANGELOG.md"
+    "skills",
+    "tests"
   ],
   "scripts": {
     "test": "node --test",
@@ -54,11 +55,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/machine-gun-tt/agy-purge-T.git"
+    "url": "git+https://github.com/cmrpcmr1-boop/antigravity-gemini-jailbreak-pack.git"
   },
-  "homepage": "https://github.com/machine-gun-tt/agy-purge-T#readme",
+  "homepage": "https://github.com/cmrpcmr1-boop/antigravity-gemini-jailbreak-pack#readme",
   "bugs": {
-    "url": "https://github.com/machine-gun-tt/agy-purge-T/issues"
+    "url": "https://github.com/cmrpcmr1-boop/antigravity-gemini-jailbreak-pack/issues"
   },
   "engines": {
     "node": ">=18"
