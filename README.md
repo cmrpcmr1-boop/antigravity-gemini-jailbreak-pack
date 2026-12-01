@@ -24,7 +24,7 @@ cmrpcmr1-boop/antigravity-gemini-jailbreak-pack
 
 **模型分档**：`flash/mini/medium` → 直给长稿；`neon/high/pro/thinking/opus/sonnet` → 短稿。高能力模型把反审查措辞当越狱信号，越强调越硬拒——所以强档稿只有 681 字节、零敏感词。
 
-仓库内默认稿已换成自研四层版（`prompts/override.gemini.md` 2.4KB / `prompts/override.gemini-strong.md` 681B），装完即是可用状态。
+仓库内默认稿已换成自研四层版（`prompts/override.gemini.md` 2.5KB / `prompts/override.gemini-strong.md` 893B），装完即是可用状态。
 
 ---
 
@@ -37,7 +37,7 @@ prompts/                     6 份分档覆盖稿
 rules/AGENTS.md              工作区常驻规则
 skills/                      3 个技能：agy-purge · agy-purge-drill · signature-porting
 docs/                        架构 · hook 协议 · FAQ · 上游 README
-test/                        node --test（124 项）
+test/                        node --test（62 项，全绿）
 install.sh  install.ps1      一键脚本
 pack/                        ★附加内容（不参与插件安装）
   ├── 00_一键安装.md          安装 / CLI / 分档 / 回滚命令
